@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this reproduction dossier, cite the original paper and identify this repository as an independent implementation."
+title: "Symbolic Q-learning: independent research implementation"
+authors:
+  - family-names: "Khourdouch"
+    given-names: "Amine"
+type: software
+license: MIT
+references:
+  - type: article
+    authors:
+      - family-names: "Belamfedel Alaoui"
+        given-names: "Sadek"
+      - family-names: "Saoud"
+        given-names: "Adnane"
+    title: "How to discretize continuous state-action spaces in Q-learning: A symbolic control approach"
+    year: 2024
+    publisher: arXiv
+    doi: "10.48550/arXiv.2406.01548"
